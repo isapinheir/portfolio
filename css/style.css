@@ -91,7 +91,7 @@ hr{
 }
 
 .pilula {
-    display: inline;
+    display: inline-block;
     background: var(--pilula-bg);
     border: 2px solid var(--borda);
     border-radius: var(--radius-btn);
@@ -102,6 +102,7 @@ hr{
     font-weight: 700;
     color: var(--texto2);
     text-decoration: none;
+    white-space: nowrap;
     box-shadow: 0 2px 5px rgba(92, 43, 184, 0.15), inset var(--boxshadow);
     transition: all 0.2s ease;
     cursor: default;
@@ -114,6 +115,7 @@ hr{
     background: transparent;
     border: 1px solid #ffffff;
     color: #fafafa;
+    font-size: .9rem;
 }
 
 .pilula.link:hover, .pilula.navegacao:hover{ /*estilos das pilulas*/
@@ -256,12 +258,14 @@ hr{
     display: flex;
     align-items: center;
     justify-content: space-evenly;
+    flex-wrap: nowrap;
+    overflow-x: auto;
     margin: 1rem 0 0;
     gap: 1rem;
-    flex-wrap: wrap;
 }
 
 .pasta {
+    flex-shrink: 0;
     padding:  1rem;
     font-family: inherit;
     font-size: 0.875rem;
@@ -615,7 +619,7 @@ input:focus, textarea:focus{
         flex-direction: column;
     }
     .pilula.navegacao{
-        font-size: .7rem;
+        font-size: .9rem;
     }
     /*hobbies*/
     .mini-img-box p{
